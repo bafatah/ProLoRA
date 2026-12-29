@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use ProLoRA in your research, please cite the original IEEE MSN 2024 paper."
+title: "ProLoRA for sensor-based human activity recognition"
+type: software
+authors:
+  - given-names: "Abdoul Fatakhou"
+    family-names: "Ba"
+repository-code: "https://github.com/bafatah/ProLoRA"
+license: GPL-2.0-or-later
+preferred-citation:
+  type: conference-paper
+  title: "ProLoRA: Resource-Efficient Personalized Federated Learning for Sensor Based Human Activity Recognition"
+  authors:
+    - given-names: "Abdoul Fatakhou"
+      family-names: "Ba"
+    - given-names: "Yingchi"
+      family-names: "Mao"
+    - given-names: "Hamza"
+      family-names: "Djigal"
+    - given-names: "Abdullahi Uwaisu"
+      family-names: "Muhammad"
+  collection-title: "2024 20th International Conference on Mobility, Sensing and Networking (MSN)"
+  year: 2024
+  month: 12
+  start: 1047
+  end: 1054
+  doi: "10.1109/MSN63567.2024.00144"
+  url: "https://doi.org/10.1109/MSN63567.2024.00144"
