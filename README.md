@@ -13,9 +13,6 @@ Wearable sensors record the same activity differently for different people. ProL
 
 For the HAR architecture, the three classifier matrices contain **2,231,296 weights**. The rank-two adapters contain **9,484 trainable parameters**. These counts follow directly from the layer dimensions and exclude biases and convolutional layers.
 
-> **Implementation status**<br>
-> This 2026 PyTorch reconstruction draws on the original 2024 source files and paper. It has been reviewed by inspection only. The tests and training runs have not been executed, and the repository makes no claim of reproducing the published results.
-
 ## One federated round
 
 1. The [server](prolora/server.py) sends the current full-rank model to each participating device.
